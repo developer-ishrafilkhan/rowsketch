@@ -1,0 +1,58 @@
+[
+ {
+  "updates": 250,
+  "symbol_difference": 500,
+  "cells_needed_approx": 700,
+  "cell_budget": 8899,
+  "fallback_rate": 0.0
+ },
+ {
+  "updates": 500,
+  "symbol_difference": 1000,
+  "cells_needed_approx": 1400,
+  "cell_budget": 8899,
+  "fallback_rate": 0.0
+ },
+ {
+  "updates": 1000,
+  "symbol_difference": 2000,
+  "cells_needed_approx": 2800,
+  "cell_budget": 8899,
+  "fallback_rate": 0.0
+ },
+ {
+  "updates": 1500,
+  "symbol_difference": 3000,
+  "cells_needed_approx": 4200,
+  "cell_budget": 8899,
+  "fallback_rate": 0.0
+ },
+ {
+  "updates": 2000,
+  "symbol_difference": 4000,
+  "cells_needed_approx": 5600,
+  "cell_budget": 8899,
+  "fallback_rate": 0.0
+ },
+ {
+  "updates": 2500,
+  "symbol_difference": 5000,
+  "cells_needed_approx": 7000,
+  "cell_budget": 8899,
+  "fallback_rate": 0.0
+ },
+ {
+  "updates": 3000,
+  "symbol_difference": 6000,
+  "cells_needed_approx": 8400,
+  "cell_budget": 8899,
+  "fallback_rate": 0.58
+ },
+ {
+  "updates": 4000,
+  "symbol_difference": 8000,
+  "cells_needed_approx": 11200,
+  "cell_budget": 8899,
+  "fallback_rate": 1.0
+ }
+]

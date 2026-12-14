@@ -1,0 +1,10 @@
+rowsketch
+Copyright 2026 the rowsketch authors
+
+The coded-symbol index mapping (update rule and PRNG multiplier
+0xda942042e4dd58b5) follows the algorithm of:
+  Lei Yang, Yossi Gilad, Mohammad Alizadeh. "Practical Rateless Set
+  Reconciliation." ACM SIGCOMM 2024.
+and its reference implementation https://github.com/yangl1996/riblt
+(MIT License, Copyright (c) Lei Yang). No source code was copied; the
+mapping was re-implemented in Python from the published description.

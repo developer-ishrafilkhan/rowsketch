@@ -1,0 +1,474 @@
+{
+ "quick": false,
+ "env": {
+  "platform": "macOS-14.2.1-arm64-arm-64bit-Mach-O",
+  "python": "3.15.2",
+  "machine": "arm64",
+  "date": "2026-12-14"
+ },
+ "link": {
+  "rtt_s": 0.1,
+  "bandwidth_bps": 1000000.0
+ },
+ "E1": [
+  {
+   "d": 1,
+   "trials": 40,
+   "mean_cells_per_diff": 1.0,
+   "p95": 1.0
+  },
+  {
+   "d": 2,
+   "trials": 40,
+   "mean_cells_per_diff": 1.425,
+   "p95": 2.5
+  },
+  {
+   "d": 5,
+   "trials": 40,
+   "mean_cells_per_diff": 1.96,
+   "p95": 3.8
+  },
+  {
+   "d": 10,
+   "trials": 40,
+   "mean_cells_per_diff": 1.792,
+   "p95": 2.6
+  },
+  {
+   "d": 20,
+   "trials": 40,
+   "mean_cells_per_diff": 1.593,
+   "p95": 2.1
+  },
+  {
+   "d": 50,
+   "trials": 40,
+   "mean_cells_per_diff": 1.479,
+   "p95": 1.76
+  },
+  {
+   "d": 100,
+   "trials": 40,
+   "mean_cells_per_diff": 1.462,
+   "p95": 1.63
+  },
+  {
+   "d": 200,
+   "trials": 10,
+   "mean_cells_per_diff": 1.469,
+   "p95": 1.57
+  },
+  {
+   "d": 500,
+   "trials": 10,
+   "mean_cells_per_diff": 1.367,
+   "p95": 1.454
+  },
+  {
+   "d": 1000,
+   "trials": 10,
+   "mean_cells_per_diff": 1.363,
+   "p95": 1.411
+  },
+  {
+   "d": 2000,
+   "trials": 4,
+   "mean_cells_per_diff": 1.387,
+   "p95": 1.409
+  },
+  {
+   "d": 5000,
+   "trials": 4,
+   "mean_cells_per_diff": 1.37,
+   "p95": 1.394
+  }
+ ],
+ "E2": [
+  {
+   "rows": 10000,
+   "cells": 4096,
+   "windowed_peak_MiB": 0.41,
+   "windowed_s": 0.9,
+   "incremental_peak_MiB": 2.87,
+   "incremental_s": 0.86,
+   "memory_ratio": 7.0,
+   "outputs_identical": true
+  },
+  {
+   "rows": 100000,
+   "cells": 4096,
+   "windowed_peak_MiB": 0.42,
+   "windowed_s": 9.07,
+   "incremental_peak_MiB": 22.97,
+   "incremental_s": 10.93,
+   "memory_ratio": 54.9,
+   "outputs_identical": true
+  },
+  {
+   "rows": 300000,
+   "cells": 4096,
+   "windowed_peak_MiB": 0.43,
+   "windowed_s": 28.28,
+   "incremental_peak_MiB": 68.13,
+   "incremental_s": 43.83,
+   "memory_ratio": 158.5,
+   "outputs_identical": true
+  }
+ ],
+ "E3": [
+  {
+   "scenario": "10 edits, same order",
+   "rows": 100000,
+   "server_csv_bytes": 7031382,
+   "gzip_full": {
+    "bytes": 2154310,
+    "seconds": 17.33
+   },
+   "rsync_z": {
+    "bytes": 24484,
+    "seconds_est": 0.4
+   },
+   "rowsketch_stream": {
+    "bytes": 16035,
+    "seconds": 0.23,
+    "cells_used": 33,
+    "fallback_full": false,
+    "server_scans": 2,
+    "client_scans": 3,
+    "cpu_s": 6.3,
+    "verified": true
+   },
+   "rowsketch_paced": {
+    "bytes": 2372,
+    "seconds": 0.31,
+    "cells_used": 33,
+    "fallback_full": false,
+    "server_scans": 2,
+    "client_scans": 3,
+    "cpu_s": 6.3,
+    "verified": true
+   },
+   "bisection_t16384": {
+    "bytes": 719028,
+    "seconds": 6.05,
+    "rounds": 3,
+    "rows_downloaded": 28125
+   },
+   "bisection_t64": {
+    "bytes": 16271,
+    "seconds": 0.63,
+    "rounds": 5,
+    "rows_downloaded": 39
+   }
+  },
+  {
+   "scenario": "100 mixed changes, same order",
+   "rows": 100000,
+   "server_csv_bytes": 7031382,
+   "gzip_full": {
+    "bytes": 2154310,
+    "seconds": 17.33
+   },
+   "rsync_z": {
+    "bytes": 79750,
+    "seconds_est": 0.84
+   },
+   "rowsketch_stream": {
+    "bytes": 24121,
+    "seconds": 0.28,
+    "cells_used": 206,
+    "fallback_full": false,
+    "server_scans": 2,
+    "client_scans": 3,
+    "cpu_s": 6.3,
+    "verified": true
+   },
+   "rowsketch_paced": {
+    "bytes": 14633,
+    "seconds": 0.67,
+    "cells_used": 206,
+    "fallback_full": false,
+    "server_scans": 2,
+    "client_scans": 3,
+    "cpu_s": 6.4,
+    "verified": true
+   },
+   "bisection_t16384": {
+    "bytes": 2392489,
+    "seconds": 19.44,
+    "rounds": 3,
+    "rows_downloaded": 93748
+   },
+   "bisection_t64": {
+    "bytes": 83459,
+    "seconds": 1.17,
+    "rounds": 5,
+    "rows_downloaded": 290
+   }
+  },
+  {
+   "scenario": "100 mixed changes, re-exported (shuffled)",
+   "rows": 100000,
+   "server_csv_bytes": 7031382,
+   "gzip_full": {
+    "bytes": 2154310,
+    "seconds": 17.33
+   },
+   "rsync_z": {
+    "bytes": 2170642,
+    "seconds_est": 17.57
+   },
+   "rowsketch_stream": {
+    "bytes": 24121,
+    "seconds": 0.28,
+    "cells_used": 206,
+    "fallback_full": false,
+    "server_scans": 2,
+    "client_scans": 3,
+    "cpu_s": 6.2,
+    "verified": true
+   },
+   "rowsketch_paced": {
+    "bytes": 14633,
+    "seconds": 0.67,
+    "cells_used": 206,
+    "fallback_full": false,
+    "server_scans": 2,
+    "client_scans": 3,
+    "cpu_s": 6.4,
+    "verified": true
+   },
+   "bisection_t16384": {
+    "bytes": 2392489,
+    "seconds": 19.44,
+    "rounds": 3,
+    "rows_downloaded": 93748
+   },
+   "bisection_t64": {
+    "bytes": 83459,
+    "seconds": 1.17,
+    "rounds": 5,
+    "rows_downloaded": 290
+   }
+  },
+  {
+   "scenario": "1,000 mixed changes, shuffled",
+   "rows": 100000,
+   "server_csv_bytes": 7031382,
+   "gzip_full": {
+    "bytes": 2154310,
+    "seconds": 17.33
+   },
+   "rsync_z": {
+    "bytes": 2170642,
+    "seconds_est": 17.57
+   },
+   "rowsketch_stream": {
+    "bytes": 112736,
+    "seconds": 0.91,
+    "cells_used": 2066,
+    "fallback_full": false,
+    "server_scans": 2,
+    "client_scans": 3,
+    "cpu_s": 6.3,
+    "verified": true
+   },
+   "rowsketch_paced": {
+    "bytes": 95693,
+    "seconds": 1.5,
+    "cells_used": 2066,
+    "fallback_full": false,
+    "server_scans": 2,
+    "client_scans": 3,
+    "cpu_s": 6.3,
+    "verified": true
+   },
+   "bisection_t16384": {
+    "bytes": 2551924,
+    "seconds": 20.72,
+    "rounds": 3,
+    "rows_downloaded": 100000
+   },
+   "bisection_t64": {
+    "bytes": 458653,
+    "seconds": 4.17,
+    "rounds": 5,
+    "rows_downloaded": 2921
+   }
+  },
+  {
+   "scenario": "identical rows, shuffled",
+   "rows": 100000,
+   "server_csv_bytes": 7031382,
+   "gzip_full": {
+    "bytes": 2154310,
+    "seconds": 17.33
+   },
+   "rsync_z": {
+    "bytes": 2170642,
+    "seconds_est": 17.57
+   },
+   "rowsketch_stream": {
+    "bytes": 13720,
+    "seconds": 0.21,
+    "cells_used": 1,
+    "fallback_full": false,
+    "server_scans": 1,
+    "client_scans": 2,
+    "cpu_s": 4.2,
+    "verified": true
+   },
+   "rowsketch_paced": {
+    "bytes": 706,
+    "seconds": 0.2,
+    "cells_used": 1,
+    "fallback_full": false,
+    "server_scans": 1,
+    "client_scans": 2,
+    "cpu_s": 4.2,
+    "verified": true
+   },
+   "bisection_t16384": {
+    "bytes": 936,
+    "seconds": 0.21,
+    "rounds": 2,
+    "rows_downloaded": 0
+   },
+   "bisection_t64": {
+    "bytes": 936,
+    "seconds": 0.21,
+    "rounds": 2,
+    "rows_downloaded": 0
+   }
+  },
+  {
+   "scenario": "10% of rows edited",
+   "rows": 100000,
+   "server_csv_bytes": 7031382,
+   "gzip_full": {
+    "bytes": 2154310,
+    "seconds": 17.33
+   },
+   "rsync_z": {
+    "bytes": 2132850,
+    "seconds_est": 17.26
+   },
+   "rowsketch_stream": {
+    "bytes": 1280432,
+    "seconds": 9.06,
+    "cells_used": 26995,
+    "fallback_full": false,
+    "server_scans": 4,
+    "client_scans": 5,
+    "cpu_s": 15.6,
+    "verified": true
+   },
+   "rowsketch_paced": {
+    "bytes": 1113890,
+    "seconds": 12.03,
+    "cells_used": 26995,
+    "fallback_full": false,
+    "server_scans": 4,
+    "client_scans": 5,
+    "cpu_s": 15.6,
+    "verified": true
+   },
+   "bisection_t16384": {
+    "bytes": 2551924,
+    "seconds": 20.72,
+    "rounds": 3,
+    "rows_downloaded": 100000
+   },
+   "bisection_t64": {
+    "bytes": 1693022,
+    "seconds": 14.04,
+    "rounds": 5,
+    "rows_downloaded": 33768
+   }
+  },
+  {
+   "scenario": "50% of rows edited (failure regime)",
+   "rows": 100000,
+   "server_csv_bytes": 7031382,
+   "gzip_full": {
+    "bytes": 2154310,
+    "seconds": 17.33
+   },
+   "rsync_z": {
+    "bytes": 2170642,
+    "seconds_est": 17.57
+   },
+   "rowsketch_stream": {
+    "bytes": 2564996,
+    "seconds": 20.62,
+    "cells_used": 64,
+    "fallback_full": true,
+    "server_scans": 2,
+    "client_scans": 3,
+    "cpu_s": 9.0,
+    "verified": true
+   },
+   "rowsketch_paced": {
+    "bytes": 2553939,
+    "seconds": 20.82,
+    "cells_used": 64,
+    "fallback_full": true,
+    "server_scans": 2,
+    "client_scans": 3,
+    "cpu_s": 9.4,
+    "verified": true
+   },
+   "bisection_t16384": {
+    "bytes": 2551924,
+    "seconds": 20.72,
+    "rounds": 3,
+    "rows_downloaded": 100000
+   },
+   "bisection_t64": {
+    "bytes": 3442742,
+    "seconds": 28.04,
+    "rounds": 5,
+    "rows_downloaded": 93052
+   }
+  }
+ ],
+ "E4": [
+  {
+   "rows": 10000,
+   "csv_bytes": 692983,
+   "rowsketch_paced_bytes": 14478,
+   "gzip_full_bytes": 215593,
+   "rsync_z_bytes": 220725,
+   "cpu_s": 0.6,
+   "us_per_row_per_scan": 15.7
+  },
+  {
+   "rows": 30000,
+   "csv_bytes": 2100698,
+   "rowsketch_paced_bytes": 14601,
+   "gzip_full_bytes": 646082,
+   "rsync_z_bytes": 654981,
+   "cpu_s": 1.9,
+   "us_per_row_per_scan": 15.8
+  },
+  {
+   "rows": 100000,
+   "csv_bytes": 7032435,
+   "rowsketch_paced_bytes": 14621,
+   "gzip_full_bytes": 2154663,
+   "rsync_z_bytes": 2170996,
+   "cpu_s": 6.3,
+   "us_per_row_per_scan": 15.8
+  },
+  {
+   "rows": 300000,
+   "csv_bytes": 21316372,
+   "rowsketch_paced_bytes": 14692,
+   "gzip_full_bytes": 6481440,
+   "rsync_z_bytes": 6510125,
+   "cpu_s": 19.1,
+   "us_per_row_per_scan": 15.9
+  }
+ ]
+}
