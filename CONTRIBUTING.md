@@ -16,7 +16,7 @@ Thanks for helping. rowsketch is small on purpose; please keep it that way.
 
 ## Setup
 ```sh
-git clone <repo> && cd rowsketch
+git clone https://github.com/developer-ishrafilkhan/rowsketch.git && cd rowsketch
 python3 -m unittest discover -s tests      # ~5 s
 python3 bench/run_bench.py --quick         # ~1 min
 ```

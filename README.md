@@ -87,9 +87,20 @@ caveats: [EXPERIMENTS.md](EXPERIMENTS.md).
 
 ## Install
 
+Requires Python 3.10 or newer. There are no other dependencies.
+
 ```sh
-python3 -m pip install .          # Python ≥ 3.10, no dependencies
+python3 -m pip install "git+https://github.com/developer-ishrafilkhan/rowsketch"
 rowsketch demo                    # self-contained demo over localhost TCP
+```
+
+From a clone (for development):
+
+```sh
+git clone https://github.com/developer-ishrafilkhan/rowsketch.git
+cd rowsketch
+python3 -m pip install -e .
+python3 -m unittest discover -s tests
 ```
 
 Hardware: any machine that runs Python. Memory is about 1 MB per 4,096-symbol

@@ -34,7 +34,7 @@ worst case near a plain transfer, and a verified patch. Details and an honest
 
 ## Try it
 ```sh
-python3 -m pip install .
+python3 -m pip install "git+https://github.com/developer-ishrafilkhan/rowsketch"
 rowsketch demo
 ```
 
